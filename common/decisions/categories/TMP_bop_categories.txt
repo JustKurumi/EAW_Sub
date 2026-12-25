@@ -1,0 +1,21 @@
+TMP_manas_bop_category = {
+	icon = GFX_decision_category_generic_political_actions
+	allowed = {
+		original_tag = TMP
+	}
+	visible = {
+		has_power_balance = {
+			id = TMP_manas_bop
+		}
+	}
+}
+
+TMP_debug_decisions = {
+	icon = GFX_decision_category_generic_political_actions
+	allowed = {
+		original_tag = TMP
+	}
+	visible = {
+		is_debug = yes
+	}
+}

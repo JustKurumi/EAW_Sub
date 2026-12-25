@@ -57,9 +57,5 @@ recruit_character = TMP_geld
 recruit_character = TMP_gabiru
 
 add_ideas = TMP_great_sage
-add_ideas = TMP_idea_raphael
 add_ideas = TMP_predator
 add_ideas = TMP_degenerate
-add_ideas = TMP_starved
-add_ideas = TMP_gluttony
-add_ideas = TMP_beelzebuth

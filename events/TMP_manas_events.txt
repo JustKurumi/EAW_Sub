@@ -1,0 +1,79 @@
+add_namespace = TMP_manas_events
+
+# Beelzebuth reaches 100% (-1.0) -> Communism
+country_event = {
+	id = TMP_manas_events.1
+	title = TMP_manas_events.1.t
+	desc = TMP_manas_events.1.d
+	picture = GFX_report_event_generic_rally_3
+
+	is_triggered_only = yes
+
+	trigger = {
+		original_tag = TMP
+		NOT = { has_country_flag = TMP_beelzebuth_takeover_done }
+		has_power_balance = {
+			id = TMP_manas_bop
+			value < -0.99
+		}
+	}
+
+	immediate = {
+		set_country_flag = TMP_beelzebuth_takeover_done
+	}
+
+	option = {
+		name = TMP_manas_events.1.a
+		set_politics = {
+			ruling_party = communism
+			elections_allowed = no
+		}
+		add_popularity = {
+			ideology = communism
+			popularity = 0.25
+		}
+		if = {
+			limit = { has_effect = eaw_sub_update_tempest_cosmetic_tag }
+			eaw_sub_update_tempest_cosmetic_tag = yes
+		}
+	}
+}
+
+# Raphael reaches 100% (+1.0) -> Fascism
+country_event = {
+	id = TMP_manas_events.2
+	title = TMP_manas_events.2.t
+	desc = TMP_manas_events.2.d
+	picture = GFX_report_event_generic_rally_3
+
+	is_triggered_only = yes
+
+	trigger = {
+		original_tag = TMP
+		NOT = { has_country_flag = TMP_raphael_takeover_done }
+		has_power_balance = {
+			id = TMP_manas_bop
+			value > 0.99
+		}
+	}
+
+	immediate = {
+		set_country_flag = TMP_raphael_takeover_done
+	}
+
+	option = {
+		name = TMP_manas_events.2.a
+		set_politics = {
+			ruling_party = fascism
+			elections_allowed = no
+		}
+		add_popularity = {
+			ideology = fascism
+			popularity = 0.25
+		}
+		if = {
+			limit = { has_effect = eaw_sub_update_tempest_cosmetic_tag }
+			eaw_sub_update_tempest_cosmetic_tag = yes
+		}
+	}
+}

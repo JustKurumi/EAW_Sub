@@ -1,0 +1,7 @@
+﻿l_english:
+ TMP_manas_bop_category:0 "Manas Balance of Power"
+ TMP_debug_decisions:0 "Tempest Debug Controls"
+ TMP_debug_activate_manas_bop:0 "[DEBUG] Awaken Raphael & Beelzebuth BoP"
+ TMP_debug_bop_push_raphael:0 "[DEBUG] Shift BoP +0.25 (Raphael)"
+ TMP_debug_bop_push_beelzebuth:0 "[DEBUG] Shift BoP -0.25 (Beelzebuth)"
+ TMP_debug_bop_reset_rimuru:0 "[DEBUG] Reset BoP to 0.0 (Rimuru)"

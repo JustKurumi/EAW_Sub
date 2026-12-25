@@ -1,0 +1,100 @@
+TMP_debug_decisions = {
+	TMP_debug_activate_manas_bop = {
+		icon = generic_decision
+		allowed = {
+			original_tag = TMP
+		}
+		visible = {
+			is_debug = yes
+			NOT = {
+				has_power_balance = {
+					id = TMP_manas_bop
+				}
+			}
+		}
+		cost = 0
+		complete_effect = {
+			if = {
+				limit = { has_idea = TMP_great_sage }
+				swap_ideas = {
+					remove_idea = TMP_great_sage
+					add_idea = TMP_idea_raphael
+				}
+			}
+			if = {
+				limit = { has_idea = TMP_gluttony }
+				swap_ideas = {
+					remove_idea = TMP_gluttony
+					add_idea = TMP_beelzebuth
+				}
+			}
+			set_power_balance = {
+				id = TMP_manas_bop
+				set_value = 0.0
+			}
+		}
+	}
+
+	TMP_debug_bop_push_raphael = {
+		icon = generic_decision
+		allowed = {
+			original_tag = TMP
+		}
+		visible = {
+			is_debug = yes
+			has_power_balance = {
+				id = TMP_manas_bop
+			}
+		}
+		cost = 0
+		days_re_enable = 1
+		complete_effect = {
+			add_power_balance_value = {
+				id = TMP_manas_bop
+				value = 0.25
+			}
+		}
+	}
+
+	TMP_debug_bop_push_beelzebuth = {
+		icon = generic_decision
+		allowed = {
+			original_tag = TMP
+		}
+		visible = {
+			is_debug = yes
+			has_power_balance = {
+				id = TMP_manas_bop
+			}
+		}
+		cost = 0
+		days_re_enable = 1
+		complete_effect = {
+			add_power_balance_value = {
+				id = TMP_manas_bop
+				value = -0.25
+			}
+		}
+	}
+
+	TMP_debug_bop_reset_rimuru = {
+		icon = generic_decision
+		allowed = {
+			original_tag = TMP
+		}
+		visible = {
+			is_debug = yes
+			has_power_balance = {
+				id = TMP_manas_bop
+			}
+		}
+		cost = 0
+		days_re_enable = 1
+		complete_effect = {
+			set_power_balance = {
+				id = TMP_manas_bop
+				set_value = 0.0
+			}
+		}
+	}
+}

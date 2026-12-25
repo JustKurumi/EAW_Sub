@@ -1,0 +1,111 @@
+TMP_manas_bop = {
+	initial_value = 0.0
+	left_side = TMP_bop_beelzebuth
+	right_side = TMP_bop_raphael
+	decision_category = TMP_manas_bop_category
+
+	range = {
+		id = TMP_bop_rimuru_center
+		min = -0.15
+		max = 0.15
+		modifier = {
+			political_power_factor = 0.15
+			stability_factor = 0.10
+			drift_defence_factor = 0.20
+		}
+		on_activate = {
+			set_power_balance_gfx = {
+				id = TMP_manas_bop
+				gfx = GFX_bop_TMP_rimuru_center
+			}
+		}
+	}
+
+	side = {
+		id = TMP_bop_beelzebuth
+		icon = GFX_bop_TMP_beelzebuth_side
+		range = {
+			id = TMP_bop_beelzebuth_hungry
+			min = -0.50
+			max = -0.15
+			modifier = {
+				army_attack_factor = 0.10
+				equipment_capture_factor = 0.20
+				stability_factor = -0.05
+			}
+		}
+		range = {
+			id = TMP_bop_beelzebuth_dominant
+			min = -0.90
+			max = -0.50
+			modifier = {
+				army_attack_factor = 0.20
+				supply_consumption_factor = -0.20
+				stability_factor = -0.15
+			}
+		}
+		range = {
+			id = TMP_bop_abyss_unleashed
+			min = -1.00
+			max = -0.90
+			modifier = {
+				army_attack_factor = 0.30
+				supply_consumption_factor = -0.30
+				stability_factor = -0.25
+			}
+			on_activate = {
+				if = {
+					limit = {
+						NOT = { has_country_flag = TMP_beelzebuth_takeover_done }
+					}
+					country_event = { id = TMP_manas_events.1 days = 1 }
+				}
+			}
+		}
+	}
+
+	side = {
+		id = TMP_bop_raphael
+		icon = GFX_bop_TMP_raphael_side
+		range = {
+			id = TMP_bop_raphael_calculating
+			min = 0.15
+			max = 0.50
+			modifier = {
+				research_speed_factor = 0.15
+				encryption_factor = 0.20
+				war_support_factor = -0.05
+			}
+		}
+		range = {
+			id = TMP_bop_raphael_dominant
+			min = 0.50
+			max = 0.90
+			modifier = {
+				research_speed_factor = 0.30
+				decryption_factor = 0.35
+				subversive_activites_upkeep = -0.25
+				stability_factor = -0.10
+			}
+		}
+		range = {
+			id = TMP_bop_manas_ciel
+			min = 0.90
+			max = 1.00
+			modifier = {
+				research_speed_factor = 0.50
+				decryption_factor = 0.50
+				subversive_activites_upkeep = -0.50
+				stability_factor = -0.25
+			}
+			on_activate = {
+				if = {
+					limit = {
+						NOT = { has_country_flag = TMP_raphael_takeover_done }
+					}
+					country_event = { id = TMP_manas_events.2 days = 1 }
+				}
+			}
+		}
+	}
+}

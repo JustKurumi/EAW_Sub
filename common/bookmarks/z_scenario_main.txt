@@ -51,6 +51,9 @@ bookmarks = {
 			ideology = neutrality
 			label = { CSS_EquestriaFilter }
 			ideas = {
+				TMP_great_sage
+				TMP_predator
+				TMP_degenerate
 			}
 			focuses = {
 			}
