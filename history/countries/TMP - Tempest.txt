@@ -1,0 +1,44 @@
+capital = 221
+
+oob = "Tempest_1007"
+
+set_research_slots = 3
+
+set_technology = {
+	pony_race = 1
+	tech_unicorn = 1
+	melee_weapons = 1
+	melee_weapons1 = 1
+	pre_gw_artillery = 1
+	tech_pegasi = 1
+	infantry_weapons = 1
+	infantry_weapons1 = 1
+	support_weapons =1
+	interwar_antitank = 1
+	gw_artillery = 1
+	tech_support = 1
+	fuel_silos = 1
+	tech_recon = 1
+	tech_field_hospital = 1
+	tech_military_police = 1
+	tech_engineers = 1
+	# trench_warfare = 1
+	tech_trucks = 1
+	motorised_infantry = 1
+	interwar_antiair = 1
+	# fleet_in_being = 1
+	basic_train = 1
+}
+
+set_popularities = {
+	democratic = 25
+	fascism = 25
+	communism = 5
+	neutrality = 45
+}
+set_politics = {
+	ruling_party = neutrality
+	last_election = "1.10.10"
+	election_frequency = 36
+	elections_allowed = no
+}
