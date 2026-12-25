@@ -1,0 +1,16 @@
+TMP_neutrality = {
+	color = rgb { 156 159 255 }
+	color_ui = rgb { 156 159 255 }
+}
+TMP_democratic = {
+	color = rgb { 58 65 247 }
+	color_ui = rgb { 58 65 247 }
+}
+TMP_fascism = {
+	color = rgb { 82 84 143 }
+	color_ui = rgb { 82 84 143 }
+}
+TMP_communism = {
+	color = rgb { 222 51 48 }
+	color_ui = rgb { 222 51 48 }
+}

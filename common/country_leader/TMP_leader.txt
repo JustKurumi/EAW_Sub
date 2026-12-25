@@ -1,0 +1,27 @@
+leader_traits = {
+	TMP_constitutional_slime_king = {
+		random = no
+		political_power_factor = 0.10
+		stability_factor = 0.05
+		justify_war_goal_time = 0.15
+	}
+
+	TMP_demon_lord_seed = {
+		random = no
+		compliance_growth = 0.05
+		max_command_power = -15
+	}
+	TMP_crown_of_consensus = {
+		random = no
+		political_power_factor = 0.05
+		stability_factor = 0.08
+		trade_opinion_factor = 0.25
+		join_faction_tension = 0.10
+	}
+
+	TMP_civic_federationist = {
+		random = no
+		consumer_goods_factor = -0.05
+		compliance_growth = 0.05
+	}
+}

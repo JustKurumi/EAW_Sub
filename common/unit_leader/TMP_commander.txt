@@ -1,0 +1,46 @@
+leader_traits = {
+	TMP_ranga_star_wolf_vanguard = {
+		type = corps_commander
+		trait_type = personality_trait
+		modifier = {
+			recon_factor = 0.10
+			army_speed_factor = 0.05
+			offence = 0.05
+		}
+	}
+	TMP_benimaru_field_marshal = { # kijin general
+		type = field_marshal
+		trait_type = personality_trait
+		modifier = {
+			planning_speed = 0.10
+			army_breakthrough_factor = 0.05
+		}
+	}
+	TMP_shion_ogre_vanguard = {
+		type = corps_commander
+		trait_type = personality_trait
+		modifier = {
+			offence = 0.10
+			army_speed_factor = 0.05
+			defence = -0.05
+		}
+	}
+	TMP_souei_shadow_infiltrator = {
+		type = corps_commander
+		trait_type = personality_trait
+		modifier = {
+			recon_factor = 0.12
+			special_forces_attack_factor = 0.10
+			army_speed_factor = 0.05
+		}
+	}
+	TMP_gabiru_lizard_vanguard = {
+		type = corps_commander
+		trait_type = personality_trait
+		modifier = {
+			army_speed_factor = 0.06
+			offence = 0.05
+			defence = -0.05
+		}
+	}
+}

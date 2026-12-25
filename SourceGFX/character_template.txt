@@ -1,0 +1,74 @@
+characters = {
+	TAG_character_name = { #country leader
+		name = TAG_character_name_loc_key
+		portraits = {
+			civilian = {
+				large = GFX_portrait_TAG_character_name_large
+				small = GFX_portrait_TAG_character_name_small
+			}
+		}
+		country_leader = {
+			ideology = { } # e.g. fascism_ideology or EaW sub-ideology
+			expire = "1965.1.1.1"
+			traits = { }
+			id = -1
+		}
+	}
+	TAG_character_name = { # advisor
+		name = TAG_character_name_loc_key
+		portraits = {
+			army = {
+				small = GFX_portrait_TAG_character_name_small
+			}
+		}
+		advisor = {
+			slot = { } # political_advisor / army_chief / theorist / high_command
+			idea_token = TAG_character_name_advisor
+			allowed = {
+				original_tag = TAG
+			}
+			available = { }
+			traits = { }
+			cost = 150
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	TAG_character_name = { # field marshal
+		name = TAG_character_name_loc_key
+		portraits = {
+			army = {
+				large = GFX_portrait_TAG_character_name_army_large
+				small = GFX_portrait_TAG_character_name_army_small
+			}
+		}
+		field_marshal = {
+			traits = { }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			legacy_id = -1
+		}
+	}
+	TAG_character_name = { # corps commander
+		name = TAG_character_name_loc_key
+		portraits = {
+			army = {
+				large = GFX_portrait_TAG_character_name_army_large
+				small = GFX_portrait_TAG_character_name_army_small
+			}
+		}
+		corps_commander = {
+			traits = { }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			legacy_id = -1
+		}
+	}
+}

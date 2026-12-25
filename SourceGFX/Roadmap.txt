@@ -1,0 +1,32 @@
+Step 1:
+	Define Characters & PortraitsCreate your character file: Add common/characters/eaw_sub_tempest_characters.txt (UTF-8 without BOM).
+	Add the Day-1 OPM roster: Define Rimuru Tempest (as country_leader for your starting ideology and any non-fascist paths you plan to support), plus your early advisors/commanders: Rigurd, Rigur, Ranga, Benimaru, Shuna, Shion, Souei, Hakurou, Geld, and Gabiru. Keep stats and traits scaled for an OPM (Demon Lord Seed era).
+	Pre-define Raphael: Add Raphael's character block in the same file, including her country_leader entry (for fascism) and any commander/advisor roles she will take over-do not recruit her in history/countries/ yet.
+	Register portraits & localisation: Add .dds/.tga portraits in gfx/leaders/TMP/ (or your tag folder), register sprite keys in interface/, and add character names/titles in localisation/english/eaw_sub_tempest_l_english.yml (saved as UTF-8 with BOM).
+Step 2:
+	Recruit Day-1 Characters in Country HistoryOpen your country history file: history/countries/TMP - <Country>.txt (using your actual tag).
+	Recruit starting cast: Add recruit_character = <id> for Rimuru and the 10 Day-1 OPM characters-omitting Raphael, Diablo, Veldora, and Dungeon late-game characters.
+	Set starting politics: Confirm your starting ruling ideology matches Rimuru's country_leader slot and set your starting national spirits (next step).
+Step 3:
+	Build the Passive Great Sage Spirit (and Raphael Replacement)Create ideas file: Add common/ideas/eaw_sub_tempest_ideas.txt (UTF-8 without BOM).
+	Define Great Sage (Rimuru-locked): Add a passive national spirit under country = { ... } with allowed = { original_tag = TMP } and available = { has_country_leader = { character = TMP_rimuru } } (replace IDs with your actual ones) so it only stays active while Rimuru rules.
+	Define Raphael's Spirit: Add a second passive spirit for post-evolution / post-takeover (scaled stronger, with authoritarian/efficiency modifiers).
+	Apply on startup: Add add_ideas = TMP_great_sage inside your country history file (or inside on_startup in common/on_actions/) so it's active on day 1.
+Step 4:
+	Set Up the Raphael Balance of Power (BoP)Create BoP file: Add common/bop/eaw_sub_tempest_bop.txt (UTF-8 without BOM).
+	Define sides & bands: Set up two sides-Rimuru's Consensus (left) and Raphael's Optimization (right)-with escalation ranges modeled on vanilla Italy's BoP (giving increasing research/production/doctrine buffs on Raphael's side paired with stability/PP/diplomacy trade-offs).
+	Add side icons: Supply valid sprite keys for both sides in interface/ so neither side renders blank.
+	Gate activation: Do not start the BoP on day 1; activate it later via set_power_balance = { id = TMP_raphael_bop } in your post-Great-Sage evolution focus or event.
+	Add takeover trigger: At the extreme right range (or via an on_bop_range_entered / scripted event check), fire the Raphael Takeover event (Step 5).
+Step 5:
+	Script the Fascism Flip & Full Rimuru ReplacementCreate the takeover event: Add events/eaw_sub_tempest_events.txt (UTF-8 without BOM).
+	Execute the full slot swap inside the event's option:
+		Flip ideology: set_politics = { ruling_party = fascism elections_allowed = no } (adjust fascism if using a custom EAW ideology key).
+		Swap leaders & retire Rimuru: Call recruit_character = TMP_raphael, promote her with promote_character = TMP_raphael, and call retire_character = TMP_rimuru so Rimuru is removed from every leader, advisor, and commander slot she occupied.
+		Swap passive spirits: remove_ideas = TMP_great_sage and add_ideas = TMP_raphael_spirit.
+		Remove/freeze the BoP: remove_power_balance = { id = TMP_raphael_bop } (so it stops ticking after Rimuru is gone).
+		Sync cosmetic tag: Trigger your cosmetic-tag update helper (eaw_sub_update_tempest_cosmetic_tag = yes) so the map color/flag shifts immediately.
+Step 6:
+	Sync on_actions & AuditCheck common/on_actions/eaw_sub_on_actions.txt: Ensure on_ruling_change updates your cosmetic tag and also strips TMP_great_sage if Rimuru is ever removed outside the takeover event.
+	Audit triggers: Search your submod folder for Rimuru's character ID across common/, events/, history/, and localisation/ to confirm no stray has_country_leader or recruit_character calls break or resurrect Rimuru after the takeover.
+	Syntax & encoding check: Confirm no attribute arguments are left empty (e.g., icon = ), save all .txt files as UTF-8 without BOM and .yml files as UTF-8 with BOM, and launch with -debug to clear any error.log entries.

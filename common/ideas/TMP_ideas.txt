@@ -1,0 +1,160 @@
+ideas = {
+	country = {
+		TMP_great_sage = {
+			picture = GFX_idea_TMP_great_sage
+			allowed = {
+				original_tag = TMP
+			}
+			available = { has_country_leader = { character = TMP_rimuru_tempest } }
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.25
+				political_power_factor = 0.15
+				planning_speed = 0.20
+				encryption_factor = 0.25
+				decryption_factor = 0.25
+				production_factory_efficiency_gain_factor = 0.10
+				drift_defence_factor = 0.25
+			}
+		}
+
+		TMP_idea_raphael = {
+			picture = GFX_idea_TMP_manas_raphael
+			allowed = {
+				original_tag = TMP
+			}
+			available = { has_country_leader = { character = TMP_rimuru_tempest } }
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.45
+				political_power_factor = 0.30
+				planning_speed = 0.35
+				max_planning = 0.20
+				encryption_factor = 0.50
+				decryption_factor = 0.50
+				intel_network_gain_factor = 0.30
+				subversive_activites_upkeep = -0.50
+				resistance_target = -0.15
+				stability_factor = -0.10
+			}
+		}
+		# --- Predator (Day-1 / Early Game) ---
+		# Lore: Absorption, stomach storage, mimicry, and isolation.
+		# Gameplay: Logistics/supply cushion, equipment capture, and attrition resilience.
+		TMP_predator = {
+			picture = GFX_idea_TMP_predator
+			allowed = {
+				original_tag = TMP
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				equipment_capture_factor = 0.25
+				supply_consumption_factor = -0.15
+				out_of_supply_factor = -0.20
+				attrition = -0.15
+				production_factory_max_efficiency_factor = 0.05
+			}
+		}
+
+		# --- Degenerate (Early-Mid Game / Shizu Inheritance) ---
+		# Lore: Synthesis and Separation—fusing skills/materials and breaking them down.
+		# Gameplay: Production efficiency scaling, conversion/refitting speed, and resource extraction.
+		TMP_degenerate = {
+			picture = GFX_idea_TMP_degenerate
+			allowed = {
+				original_tag = TMP
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				production_factory_efficiency_gain_factor = 0.20
+				production_factory_start_efficiency_factor = 0.15
+				equipment_conversion_speed = 0.30
+				local_resources_factor = 0.20
+				research_speed_factor = 0.05
+			}
+		}
+
+		# --- Starved (Orc Lord Absorption / Mid-Game) ---
+		# Lore: Corrosion, Receive/Provide, and relentless, hive-like consumption.
+		# Gameplay: Raw manpower/org recovery, aggressive offensive punch, and brutal attrition/supply pressure.
+		# Trade-off: Stability hit to reflect the unstable, ravenous nature of the skill.
+		TMP_starved = {
+			picture = GFX_idea_TMP_starved
+			allowed = {
+				original_tag = TMP
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				conscription_factor = 0.20
+				army_morale_factor = 0.15
+				army_attack_factor = 0.10
+				supply_consumption_factor = -0.10
+				stability_factor = -0.08
+				war_support_factor = 0.10
+			}
+		}
+
+		# --- Gluttony (Merged Evolution: Predator + Starved via Degenerate) ---
+		# Lore: Massive-scale consumption, corrosion, and instantaneous assimilation.
+		# Gameplay: Super-spirit combining the best of Predator and Starved, with boosted stats.
+		TMP_gluttony = {
+			picture = GFX_idea_TMP_gluttony
+			allowed = {
+				original_tag = TMP
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				equipment_capture_factor = 0.40
+				supply_consumption_factor = -0.25
+				out_of_supply_factor = -0.30
+				attrition = -0.25
+				army_attack_factor = 0.15
+				army_org_damage_factor = 0.15
+				conscription_factor = 0.25
+				army_morale_factor = 0.20
+				local_resources_factor = 0.25
+				stability_factor = -0.05
+			}
+		}
+		TMP_beelzebuth = {
+			picture = GFX_idea_TMP_beelzebuth
+			allowed = {
+				original_tag = TMP
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			modifier = {
+				equipment_capture_factor = 0.60
+				supply_consumption_factor = -0.35
+				out_of_supply_factor = -0.45
+				attrition = -0.35
+				army_attack_factor = 0.25
+				army_org_damage_factor = 0.25
+				conscription_factor = 0.35
+				army_morale_factor = 0.25
+				local_resources_factor = 0.35
+				stability_factor = -0.12
+			}
+		}
+	}
+}

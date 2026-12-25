@@ -1,0 +1,307 @@
+characters = {
+	TMP_rimuru_tempest = { #country leader
+		name = TMP_rimuru_tempest_loc_key
+		portraits = {
+			civilian = {
+				large = GFX_portrait_TMP_rimuru_tempest_large
+				small = GFX_portrait_TMP_rimuru_tempest_small
+			}
+		}
+		country_leader = {
+			ideology = constitutional_monarchism
+			expire = "1965.1.1.1"
+			traits = {
+				TMP_constitutional_slime_king
+				TMP_demon_lord_seed
+			}
+			id = -1
+		}
+		country_leader = {
+			ideology = harmonic_constitutionalism
+			expire = "1965.1.1.1"
+			traits = {
+				TMP_crown_of_consensus
+				TMP_civic_federationist
+			}
+			id = -1
+		}
+	}
+	TMP_raphael = { #country leader
+		name = TMP_raphael_loc_key
+		portraits = {
+			civilian = {
+				large = GFX_portrait_TMP_raphael_large
+				small = GFX_portrait_TMP_raphael_small
+			}
+		}
+		country_leader = {
+			ideology = surveillance_state # e.g. fascism_ideology or EaW sub-ideology
+			expire = "1965.1.1.1"
+			traits = { }
+			id = -1
+		}
+	}
+	TMP_rigurd = { #advisor
+		name = TMP_rigurd_loc_key
+		portraits = {
+			civilian = {
+				small = GFX_portrait_TMP_rigurd_small
+			}
+		}
+		advisor = {
+			slot = political_advisor # political_advisor / army_chief / theorist / high_command
+			idea_token = TMP_rigurd_advisor
+			allowed = {
+				original_tag = TMP
+			}
+			available = { }
+			traits = { TMP_rigurd_founding_chancellor }
+			cost = 150
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	TMP_rigur = { #advisor
+		name = TMP_rigur_loc_key
+		portraits = {
+			civilian = {
+				small = GFX_portrait_TMP_rigur_small
+			}
+		}
+		advisor = {
+			slot = political_advisor # political_advisor / army_chief / theorist / high_command
+			idea_token = TMP_rigur_advisor
+			allowed = {
+				original_tag = TMP
+			}
+			available = { }
+			traits = { TMP_rigur_security_chief }
+			cost = 150
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	TMP_ranga = { #advisor
+		name = TMP_ranga_loc_key
+		portraits = {
+			army = {
+				large = GFX_portrait_TMP_ranga_large
+			}
+		}
+		corps_commander = {
+			traits = { TMP_ranga_star_wolf_vanguard }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			legacy_id = -1
+		}
+	}
+	TMP_benimaru = { #advisor
+		name = TMP_benimaru_loc_key
+		portraits = {
+			army = {
+				large = GFX_portrait_TMP_benimaru_large
+				small = GFX_portrait_TMP_benimaru_small
+			}
+		}
+		field_marshal = {
+			traits = { TMP_benimaru_field_marshal }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			legacy_id = -1
+		}
+		advisor = {
+			slot = army_chief # political_advisor / army_chief / theorist / high_command
+			idea_token = TMP_benimaru_advisor
+			allowed = {
+				original_tag = TMP
+			}
+			available = { }
+			traits = { TMP_benimaru_army_chief }
+			cost = 150
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	TMP_shuna = { #advisor
+		name = TMP_shuna_loc_key
+		portraits = {
+			civilian = {
+				small = GFX_portrait_TMP_shuna_small
+			}
+		}
+		advisor = {
+			slot = political_advisor # political_advisor / army_chief / theorist / high_command
+			idea_token = TMP_shuna_advisor
+			allowed = {
+				original_tag = TMP
+			}
+			available = { }
+			traits = { TMP_shuna_priestess_secretary }
+			cost = 150
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	TMP_shion = { #advisor
+		name = TMP_shion_loc_key
+		portraits = {
+			army = {
+				large = GFX_portrait_TMP_shion_large
+				small = GFX_portrait_TMP_shion_small
+			}
+		}
+		corps_commander = {
+			traits = { TMP_shion_ogre_vanguard }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			legacy_id = -1
+		}
+		advisor = {
+			slot = high_command # political_advisor / army_chief / theorist / high_command
+			idea_token = TMP_shion_advisor
+			allowed = {
+				original_tag = TMP
+			}
+			available = { }
+			traits = { TMP_shion_high_command }
+			cost = 150
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	TMP_souei = { #advisor
+		name = TMP_souei_loc_key
+		portraits = {
+			army = {
+				large = GFX_portrait_TMP_souei_large
+			}
+			civilian = {
+				small = GFX_portrait_TMP_souei_small
+			}
+		}
+		corps_commander = {
+			traits = { TMP_souei_shadow_infiltrator }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			legacy_id = -1
+		}
+		advisor = {
+			slot = political_advisor # political_advisor / army_chief / theorist / high_command
+			idea_token = TMP_souei_advisor
+			allowed = {
+				original_tag = TMP
+			}
+			available = { }
+			traits = { TMP_souei_intel_advisor }
+			cost = 150
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	TMP_hakurou = { #advisor
+		name = TMP_hakurou_loc_key
+		portraits = {
+			army = {
+				small = GFX_portrait_TMP_hakurou_small
+			}
+		}
+		advisor = {
+			slot = theorist # political_advisor / army_chief / theorist / high_command
+			idea_token = TMP_hakurou_advisor
+			allowed = {
+				original_tag = TMP
+			}
+			available = { }
+			traits = { TMP_hakurou_theorist }
+			cost = 150
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		advisor = {
+			slot = high_command # political_advisor / army_chief / theorist / high_command
+			idea_token = TMP_hakurou_advisor
+			allowed = {
+				original_tag = TMP
+			}
+			available = { }
+			traits = { TMP_hakurou_high_command }
+			cost = 150
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	TMP_geld = { #advisor
+		name = TMP_geld_loc_key
+		portraits = {
+			army = {
+				small = GFX_portrait_TMP_geld_small
+			}
+		}
+		advisor = {
+			slot = political_advisor # political_advisor / army_chief / theorist / high_command
+			idea_token = TMP_geld_advisor
+			allowed = {
+				original_tag = TMP
+			}
+			available = { }
+			traits = { TMP_geld_master_builder }
+			cost = 150
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+	TMP_gabiru = { #advisor
+		name = TMP_gabiru_loc_key
+		portraits = {
+			civilian = {
+				small = GFX_portrait_TMP_gabiru_small
+			}
+			army = {
+				large = GFX_portrait_TMP_gabiru_large
+			}
+		}
+		corps_commander = {
+			traits = { TMP_gabiru_lizard_vanguard }
+			skill = 1
+			attack_skill = 1
+			defense_skill = 1
+			planning_skill = 1
+			logistics_skill = 1
+			legacy_id = -1
+		}
+		advisor = {
+			slot = theorist # political_advisor / army_chief / theorist / high_command
+			idea_token = TMP_gabiru_advisor
+			allowed = {
+				original_tag = TMP
+			}
+			available = { }
+			traits = { TMP_gabiru_theorist }
+			cost = 150
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+}

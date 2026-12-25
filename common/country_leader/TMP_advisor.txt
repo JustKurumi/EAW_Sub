@@ -1,0 +1,58 @@
+leader_traits = { # or advisor traits block if your EaW/submod uses a separate file
+	TMP_rigurd_founding_chancellor = {
+		random = no
+		political_power_factor = 0.15
+		stability_factor = 0.10
+		drift_defence_factor = 0.05
+	}
+	TMP_rigur_security_chief = { # vanguard scout chief
+		random = no
+		recon_factor = 0.10
+		resistance_target = -0.10
+		command_power_gain_mult = 0.05
+	}
+	TMP_benimaru_army_chief = { # hellfire tactician
+		random = no
+		army_attack_factor = 0.05
+		army_morale_factor = 0.05
+		experience_gain_army_factor = 0.10
+	}
+	TMP_shuna_priestess_secretary = {
+		random = no
+		consumer_goods_factor = -0.05
+		stability_factor = 0.05
+		opinion_gain_monthly_factor = 0.15
+	}
+	TMP_shion_high_command = {
+		army_attack_factor = 0.35
+		army_defence_factor = -0.15
+	}
+	TMP_souei_intel_advisor = { # whispering shadow
+		random = no
+		recon_factor = 0.25
+		resistance_target = -0.10
+		subversive_activites_upkeep = -0.15
+		operative_slot = 2
+	}
+	TMP_hakurou_theorist = { # blade-way grandmaster
+		random = no
+		land_doctrine_cost_factor = -0.10
+		experience_gain_army_factor = 0.15
+	}
+	TMP_hakurou_high_command = { # master swordsman's drill
+		random = no
+		army_defence_factor = 0.15
+		army_morale_factor = 0.25
+	}
+	TMP_geld_master_builder = {
+		random = no
+		production_speed_buildings_factor = 0.20
+		production_speed_bunker_factor = 0.15
+		stability_factor = 0.04
+	}
+	TMP_gabiru_theorist = {
+		random = no
+		land_doctrine_cost_factor = -0.03
+		experience_gain_army_factor = 0.08
+	}
+}

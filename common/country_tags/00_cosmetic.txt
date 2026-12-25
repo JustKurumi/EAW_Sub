@@ -1,0 +1,4 @@
+TMP_neutrality = "countries/TMP_neutrality.txt"
+TMP_democratic = "countries/TMP_democratic.txt"
+TMP_fascism = "countries/TMP_fascism.txt"
+TMP_communism = "countries/TMP_communism.txt"
