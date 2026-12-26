@@ -1,0 +1,68 @@
+﻿l_english:
+ TMP_tier1_lore.1.t:0 "Quiet in the Wardens' Quarters"
+ TMP_tier1_lore.1.d:0 "One second we were home in the Jura Forest, and the next the air tore open and left Rimuru City sitting on a strange island surrounded by endless salt water. No neighbors, no trade routes, no Veldora's aura pressing against the horizon—just panicked citizens and Rigurd's runners chalking emergency evacuation lines across the avenues. I spent half the night shifting between wards to calm people down before rumors of a second cataclysm turned orderly districts into a stampede."
+ TMP_tier1_lore.1.a:0 "Keep the streets moving."
+
+ TMP_tier1_lore.2.t:0 "Soundings at the Southern Edge"
+ TMP_tier1_lore.2.d:0 "I sent reconnaissance teams down to the southern cliffs expecting to find the edge of the rift still glowing, only to find an ocean that doesn't match a single chart we brought with us. Our lead lines hit shelves and drop-offs that make no sense, and the surf carries a faint, metallic hum that puts my slime core on edge. Whatever dragged us out of our world didn't leave a convenient return door waiting offshore."
+ TMP_tier1_lore.2.a:0 "Log the bearings and pull back."
+
+ TMP_tier1_lore.3.t:0 "An Unfamiliar Frequency"
+ TMP_tier1_lore.3.d:0 "Great Sage finally finished its first baseline sweep of the atmosphere, and even it sounds mildly annoyed by the results. The magicule density here is thinner in some bands and strangely structured in others, almost like the sky runs on a different grammar than the Cardinal World. We don't know the name of this place, its calendar, or what rules govern its ley lines, so every assumption we make right now is a gamble."
+ TMP_tier1_lore.3.a:0 "Note the discrepancies."
+
+ TMP_tier1_lore.4.t:0 "Eyes on the Cliffside"
+ TMP_tier1_lore.4.d:0 "Souei's scouts came back with sketches that made me blink twice—distant sails and winged silhouettes moving across the horizon, completely unlike the wyverns or merchants we knew back home. We have no idea what kind of people live past the water, whether they're friendly, or if they even understand spoken language. Until we know who owns these seas, our lookouts stay hidden in the brush."
+ TMP_tier1_lore.4.a:0 "Stay out of sight."
+
+ TMP_tier1_lore.5.t:0 "Bottled Horizon"
+ TMP_tier1_lore.5.d:0 "The sample racks in Shuna's makeshift lab look like a bad joke: seawater that refracts light a fraction off from Jura's runoff, and coastal moss that refuses to rot the way it should. We can't afford to poison the city just because the local ecosystem looks harmless at a glance. Shuna taped double warning labels on every jar and glared at me until I promised not to taste-test anything."
+ TMP_tier1_lore.5.a:0 "Seal the rack."
+
+ TMP_tier1_lore.6.t:0 "Static Between Two Worlds"
+ TMP_tier1_lore.6.d:0 "Our experimental relays picked up stray pulses bleeding across the water—rhythmic clicks and bursts that don't match any magic-communication array we've ever built. Great Sage managed to tangle and mute most of the outbound bleed so we aren't broadcasting our exact coordinates to strangers. If someone out there is listening, I'd rather they think their instruments are broken."
+ TMP_tier1_lore.6.a:0 "Good. Let them guess."
+
+ TMP_tier1_lore.7.t:0 "Iron Returned to the Piers"
+ TMP_tier1_lore.7.d:0 "Being stranded on an island is one thing; having half our cranes and pilings chewed up by the transition is another. Geld's crews and the dwarven-trained engineers worked straight through the spray to brace the main docks before the next swell hit. For the first time since the transport, supply barges can tie off without tearing themselves apart."
+ TMP_tier1_lore.7.a:0 "Onto the next berth."
+
+ TMP_tier1_lore.8.t:0 "Chalk Marks on the Shoals"
+ TMP_tier1_lore.8.d:0 "At low tide, surveyors wade out with poles and grease-pencils to map every sandbar, cove, and blind reef around the perimeter. We have zero local pilots who know this coastline, so every inch of safe anchorage has to be earned the hard way. One wrong landing here could strand a battalion—or invite an uninvited fleet right into our lap."
+ TMP_tier1_lore.8.a:0 "Keep the soundings quiet."
+
+ TMP_tier1_lore.9.t:0 "Guns Facing South"
+ TMP_tier1_lore.9.d:0 "Watching our crews pull the tarps off coastal batteries along an unknown sea feels surreal, considering I only wanted to build a peaceful town. None of us know if the natives out there fight with steel, black powder, or high-tier sorcery, and I really don't want to find out through a surprise bombardment. Still, having firing arcs dialed in beats hoping strangers are polite."
+ TMP_tier1_lore.9.a:0 "Hold your fire until ordered."
+
+ TMP_tier1_lore.10.t:0 "What the Tide Gave Back"
+ TMP_tier1_lore.10.d:0 "Predator has been pulling all sorts of oddities out of the wash—splintered hulls, unrecognizable fittings, and chunks of alloy that don't match anything from our workshops. Most of it is junk, of course, but Great Sage can recycle the viable mass into spare parts and plating. When you're cut off from every supplier you've ever known, you don't turn down free scrap."
+ TMP_tier1_lore.10.a:0 "Sort the usable plate."
+
+ TMP_tier1_lore.11.t:0 "The Kettle Never Runs Dry"
+ TMP_tier1_lore.11.d:0 "Ration lines are still long, and I've already overheard a few grumbles about the texture of the emergency stew, even with my skills stretching the reserves. Still, nobody's starving in the streets, and that's a miracle after a dimensional jump that left our farms behind. I told the wardens to pass along that real menus come back as soon as the supply chain settles."
+ TMP_tier1_lore.11.a:0 "A full belly beats a speech."
+
+ TMP_tier1_lore.12.t:0 "Maps on a Borrowed Table"
+ TMP_tier1_lore.12.d:0 "For the first time since the rift snapped shut, the senior executives are gathered around a single table staring at a blank sea with only our island inked in. Benimaru wants perimeter doctrine, Souei wants deeper recon, and I just want to know which direction leads to answers. Nobody agrees on what lies beyond the fog, only that we need a unified command before someone acts on impulse."
+ TMP_tier1_lore.12.a:0 "Begin the briefing."
+
+ TMP_tier1_lore.13.t:0 "Drills in the Salt Wind"
+ TMP_tier1_lore.13.d:0 "Out on the flats, Benimaru has the garrison running tight close-quarters and beach-denial drills while Hakurou barks corrections from the sidelines. Our fighters are used to forest ambushes and monster packs, not cramped island chokepoints and unfamiliar horizons. Even the dockhands pause mid-haul to watch them hold formation."
+ TMP_tier1_lore.13.a:0 "Run it once more."
+
+ TMP_tier1_lore.14.t:0 "Ledgers Before Banners"
+ TMP_tier1_lore.14.d:0 "Shuna turned an entire archive room into a wall of ink, tallies, and requisition slips so nothing in Rimuru City slips through the cracks. Oil, timber, bandages, shifts—every single citizen is accounted for despite the chaos of the crossing. It's funny how quickly a stranded expedition starts looking like a real government when someone competent holds the pen."
+ TMP_tier1_lore.14.a:0 "File the tallies."
+
+ TMP_tier1_lore.15.t:0 "Letters Without Seals"
+ TMP_tier1_lore.15.d:0 "We drafted careful, neutral dispatches—no grand titles, no demands, just basic maritime notices—to see if any coastal authority is willing to talk. For all we know, the mainlanders consider us monsters on sight, or maybe they're too wrapped up in their own affairs to care. Either way, opening a crack in the silence is better than staying completely blind."
+ TMP_tier1_lore.15.a:0 "Answer in kind."
+
+ TMP_tier1_lore.16.t:0 "Whispers Under the Wharves"
+ TMP_tier1_lore.16.d:0 "Past midnight, unnamed boats slip into the outer coves carrying crates that never touch an official ledger. I hate relying on gray-market smugglers when I don't even know their loyalties, yet medicine, tools, and secondhand rumors are hard to beat. Everyone on the docks pretends the lantern flashes were just sea-fog."
+ TMP_tier1_lore.16.a:0 "Pay in coin, not promises."
+
+ TMP_tier1_lore.17.t:0 "Ink on the Island Charter"
+ TMP_tier1_lore.17.d:0 "When the emergency charter is read aloud to the council, the room finally stops feeling like a waiting room for disaster. We still don't know the name of this world, who rules the continents beyond the waves, or whether we'll ever find Jura again. What I do know is that Rimuru City is standing, intact, and ready to decide its own next move."
+ TMP_tier1_lore.17.a:0 "Onward to the next chapter."

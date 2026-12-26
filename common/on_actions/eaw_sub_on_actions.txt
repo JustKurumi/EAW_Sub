@@ -23,4 +23,15 @@ on_actions = {
 			}
 		}
 	}
+	on_startup = {
+		effect = {
+			if = {
+				limit = { NOT = { has_global_flag = TMP_world_convergence_fired } }
+				set_global_flag = TMP_world_convergence_fired
+				every_country = {
+					country_event = { id = TMP_world_events.1 days = 1 }
+				}
+			}
+		}
+	}
 }

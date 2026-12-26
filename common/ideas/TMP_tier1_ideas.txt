@@ -1,0 +1,122 @@
+# common/ideas/TMP_tier1_ideas.txt
+ideas = {
+	country = {
+		TMP_post_rift_stabilization = {
+			modifier = {
+				stability_factor = 0.10
+				consumer_goods_factor = -0.05
+			}
+		}
+
+		TMP_great_sage_research_pulse = {
+			modifier = {
+				research_speed_factor = 0.05
+			}
+		}
+
+		TMP_magicule_sampling_idea = {
+			modifier = {
+				local_resources_factor = 0.05
+				industrial_factory_donations = 0
+				industrial_capacity_factory = -0.05
+			}
+		}
+
+		TMP_signal_jamming_idea = {
+			modifier = {
+				encryption_factor = 0.15
+				enemy_partisan_effect = -0.20
+			}
+		}
+
+		TMP_pier_repairs_idea = {
+			modifier = {
+				industry_repair_factor = 0.10
+				consumer_goods_factor = 0.02
+			}
+		}
+
+		TMP_beachhead_survey_idea = {
+			modifier = {
+				production_speed_naval_base_factor = 0.10
+				production_speed_coastal_bunker_factor = 0.10
+			}
+		}
+
+		TMP_coastal_batteries_idea = {
+			modifier = {
+				max_dig_in_factor = 0.05
+			}
+		}
+
+		TMP_predator_salvage_idea = {
+			modifier = {
+				equipment_capture_factor = 0.05
+				stability_factor = -0.02
+			}
+		}
+
+		TMP_ration_synthesis_idea = {
+			modifier = {
+				supply_consumption_factor = -0.10
+				attrition = -0.10
+			}
+		}
+
+		TMP_ration_unrest_idea = {
+			modifier = {
+				political_power_gain = -0.05
+			}
+		}
+
+		TMP_vanguard_drills_idea = {
+			modifier = {
+				army_org_factor = 0.05
+				army_core_defence_factor = 0.05
+			}
+		}
+
+		TMP_vanguard_drills_labor_idea = {
+			modifier = {
+				production_speed_buildings_factor = -0.05
+			}
+		}
+
+		TMP_domestic_stewardship_idea = {
+			modifier = {
+				consumer_goods_factor = -0.05
+				political_advisor_cost_factor = -0.15
+			}
+		}
+
+		TMP_diplomatic_feelers_idea = {
+			modifier = {
+				trade_opinion_factor = 0.05
+			}
+		}
+
+		TMP_smuggler_tributaries_idea = {
+			modifier = {
+				decryption_factor = 0.10
+				intel_network_gain_factor = 0.10
+			}
+		}
+
+		TMP_jura_equus_charter = {
+			modifier = {
+				political_power_gain = 0.10
+				compliance_gain = 0.05
+				war_support_factor = 0.05
+				supply_consumption_factor = -0.10
+				attrition = -0.10
+				army_org_factor = 0.05
+				army_core_defence_factor = 0.05
+				consumer_goods_factor = -0.05
+				political_advisor_cost_factor = -0.15
+				trade_opinion_factor = 0.05
+				decryption_factor = 0.10
+				intel_network_gain_factor = 0.10
+			}
+		}
+	}
+}

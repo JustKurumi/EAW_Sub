@@ -1,8 +1,1828 @@
 focus_tree = {
-	id = TMP_focus
+	id = TMP_focus_tree
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			original_tag = TMP
+		}
+	}
+	default = no
 
-	continuous_focus_position = {
-		x = 100
-		y = 2000
+	continuous_focus_position = { x = 1750 y = 250 }
+
+	focus = {
+		id = TMP_stabilise_the_city
+		icon = GFX_focus_generic_eagle
+		x = 35
+		y = 0
+		cost = 3 # 3 * 7 = 21 days (use 2 for 14d, 4 for 28d)
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		prerequisite = {
+		}
+
+		mutually_exclusive = {
+		}
+
+		# TMP_stabilise_the_city
+		completion_reward = {
+			add_political_power = 35
+			add_stability = 0.05
+			add_timed_idea = {
+				idea = TMP_post_rift_stabilization
+				days = 90
+			}
+			country_event = { id = TMP_tier1_lore.1 }
+		}
+	}
+	focus = {
+		id = TMP_assess_the_rift
+		icon = GFX_focus_generic_eagle
+		relative_position_id = TMP_stabilise_the_city
+		x = -5
+		y = 1
+		cost = 3 # 3 * 7 = 21 days (use 2 for 14d, 4 for 28d)
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		prerequisite = {
+			focus = TMP_stabilise_the_city
+		}
+
+		mutually_exclusive = {
+		}
+
+# TMP_assess_the_rift
+		completion_reward = {
+			add_political_power = 20
+			add_stability = -0.03
+			country_event = { id = TMP_tier1_lore.2 }
+		}
+	}
+	focus = {
+		id = TMP_great_sage_baseline
+		icon = GFX_focus_generic_eagle
+		relative_position_id = TMP_stabilise_the_city
+		x = -3
+		y = 1
+		cost = 3 # 3 * 7 = 21 days (use 2 for 14d, 4 for 28d)
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		prerequisite = {
+			focus = TMP_stabilise_the_city
+		}
+
+		mutually_exclusive = {
+		}
+
+# TMP_great_sage_baseline
+		completion_reward = {
+			add_tech_bonus = {
+				name = TMP_great_sage_baseline_bonus
+				bonus = 0.5
+				uses = 1
+				category = electronics
+			}
+			add_timed_idea = {
+				idea = TMP_great_sage_research_pulse
+				days = 90
+			}
+			country_event = { id = TMP_tier1_lore.3 }
+		}
+	}
+	focus = {
+		id = TMP_coastwatch_lookouts
+		icon = GFX_focus_generic_eagle
+		relative_position_id = TMP_assess_the_rift
+		x = 0
+		y = 1
+		cost = 3 # 3 * 7 = 21 days (use 2 for 14d, 4 for 28d)
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		prerequisite = {
+			focus = TMP_assess_the_rift
+		}
+
+		mutually_exclusive = {
+		}
+
+		# TMP_coastwatch_lookouts
+		completion_reward = {
+			add_manpower = -15
+			add_intel = {
+				target = EQS
+				civilian_intel = 5
+				army_intel = 5
+				navy_intel = 10
+			}
+			capital_scope = {
+				add_building_construction = {
+					type = radar_station
+					level = 1
+					instant_build = yes
+				}
+			}
+			country_event = { id = TMP_tier1_lore.4 }
+		}
+	}
+	focus = {
+		id = TMP_magicule_sampling
+		icon = GFX_focus_generic_eagle
+		relative_position_id = TMP_great_sage_baseline
+		x = 0
+		y = 1
+		cost = 3 # 3 * 7 = 21 days (use 2 for 14d, 4 for 28d)
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		prerequisite = {
+			focus = TMP_great_sage_baseline
+		}
+
+		mutually_exclusive = {
+		}
+
+		# TMP_magicule_sampling
+		completion_reward = {
+			add_tech_bonus = {
+				name = TMP_magicule_sampling_bonus
+				bonus = 0.5
+				uses = 1
+				category = industry
+			}
+			add_timed_idea = {
+				idea = TMP_magicule_sampling_idea
+				days = 60
+			}
+			country_event = { id = TMP_tier1_lore.5 }
+		}
+	}
+	focus = {
+		id = TMP_signal_jamming_trials
+		icon = GFX_focus_generic_eagle
+		relative_position_id = TMP_magicule_sampling
+		x = -1
+		y = 1
+		cost = 3 # 3 * 7 = 21 days (use 2 for 14d, 4 for 28d)
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		prerequisite = {
+			focus = TMP_magicule_sampling
+		}
+		prerequisite = {
+			focus = TMP_coastwatch_lookouts
+		}
+
+		mutually_exclusive = {
+		}
+
+		# TMP_signal_jamming_trials
+		completion_reward = {
+			add_timed_idea = {
+				idea = TMP_signal_jamming_idea
+				days = 180
+			}
+			EQS = {
+				add_opinion_modifier = {
+					target = TMP
+					modifier = TMP_jamming_suspicion
+				}
+			}
+			country_event = { id = TMP_tier1_lore.6 }
+		}
+	}
+	focus = {
+		id = TMP_beachhead_survey
+		icon = GFX_focus_generic_eagle
+		relative_position_id = TMP_stabilise_the_city
+		x = 5
+		y = 1
+		cost = 3 # 3 * 7 = 21 days (use 2 for 14d, 4 for 28d)
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		prerequisite = {
+			focus = TMP_stabilise_the_city
+		}
+
+		mutually_exclusive = {
+		}
+
+		# TMP_beachhead_survey
+		completion_reward = {
+			capital_scope = {
+				add_extra_state_shared_building_slots = 1
+			}
+			add_timed_idea = {
+				idea = TMP_beachhead_survey_idea
+				days = 120
+			}
+			country_event = { id = TMP_tier1_lore.8 }
+		}
+	}
+	focus = {
+		id = TMP_predator_salvage_runs
+		icon = GFX_focus_generic_eagle
+		relative_position_id = TMP_beachhead_survey
+		x = 0
+		y = 1
+		cost = 3 # 3 * 7 = 21 days (use 2 for 14d, 4 for 28d)
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		prerequisite = {
+			focus = TMP_beachhead_survey
+		}
+
+		mutually_exclusive = {
+		}
+
+		# TMP_predator_salvage_runs
+		completion_reward = {
+			add_stability = -0.02
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 250
+			}
+			add_equipment_to_stockpile = {
+				type = support_equipment
+				amount = 15
+			}
+			add_timed_idea = {
+				idea = TMP_predator_salvage_idea
+				days = 180
+			}
+			country_event = { id = TMP_tier1_lore.10 }
+		}
+	}
+	focus = {
+		id = TMP_pier_crane_repairs
+		icon = GFX_focus_generic_eagle
+		relative_position_id = TMP_stabilise_the_city
+		x = 3
+		y = 1
+		cost = 3 # 3 * 7 = 21 days (use 2 for 14d, 4 for 28d)
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		prerequisite = {
+			focus = TMP_stabilise_the_city
+		}
+
+		mutually_exclusive = {
+		}
+
+		# TMP_pier_crane_repairs
+		completion_reward = {
+			capital_scope = {
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = naval_base
+					level = 1
+					instant_build = yes
+					province = {
+						all_provinces = yes
+						limit_to_naval_base = yes
+					}
+				}
+			}
+			add_timed_idea = {
+				idea = TMP_pier_repairs_idea
+				days = 60
+			}
+			country_event = { id = TMP_tier1_lore.7 }
+		}
+	}
+	focus = {
+		id = TMP_coastal_batteries
+		icon = GFX_focus_generic_eagle
+		relative_position_id = TMP_pier_crane_repairs
+		x = 0
+		y = 1
+		cost = 3 # 3 * 7 = 21 days (use 2 for 14d, 4 for 28d)
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		prerequisite = {
+			focus = TMP_pier_crane_repairs
+		}
+
+		mutually_exclusive = {
+		}
+
+		# TMP_coastal_batteries
+		completion_reward = {
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = -200
+			}
+			add_timed_idea = {
+				idea = TMP_coastal_batteries_idea
+				days = 180
+			}
+			capital_scope = {
+				add_building_construction = {
+					type = coastal_bunker
+					level = 2
+					instant_build = yes
+					province = {
+						all_provinces = yes
+						limit_to_naval_base = yes
+					}
+				}
+			}
+			country_event = { id = TMP_tier1_lore.9 }
+		}
+	}
+	focus = {
+		id = TMP_ration_synthesis
+		icon = GFX_focus_generic_eagle
+		relative_position_id = TMP_coastal_batteries
+		x = 1
+		y = 1
+		cost = 3 # 3 * 7 = 21 days (use 2 for 14d, 4 for 28d)
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		prerequisite = {
+			focus = TMP_coastal_batteries
+		}
+		prerequisite = {
+			focus = TMP_predator_salvage_runs
+		}
+
+		mutually_exclusive = {
+		}
+
+		# TMP_ration_synthesis
+		completion_reward = {
+			add_ideas = TMP_ration_synthesis_idea
+			add_timed_idea = {
+				idea = TMP_ration_unrest_idea
+				days = 90
+			}
+			country_event = { id = TMP_tier1_lore.11 }
+		}
+	}
+	focus = {
+		id = TMP_field_quarters_setup
+		icon = GFX_focus_generic_eagle
+		relative_position_id = TMP_stabilise_the_city
+		x = 0
+		y = 4
+		cost = 3 # 3 * 7 = 21 days (use 2 for 14d, 4 for 28d)
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		prerequisite = {
+			focus = TMP_signal_jamming_trials
+		}
+		prerequisite = {
+			focus = TMP_ration_synthesis
+		}
+
+		mutually_exclusive = {
+		}
+
+		# TMP_field_quarters_setup
+		completion_reward = {
+			add_political_power = 40
+			army_experience = 10
+			navy_experience = 10
+			country_event = { id = TMP_tier1_lore.12 }
+		}
+	}
+	focus = {
+		id = TMP_vanguard_drills
+		icon = GFX_focus_generic_eagle
+		relative_position_id = TMP_field_quarters_setup
+		x = -1
+		y = 1
+		cost = 3 # 3 * 7 = 21 days (use 2 for 14d, 4 for 28d)
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		prerequisite = {
+			focus = TMP_field_quarters_setup
+		}
+
+		mutually_exclusive = {
+		}
+
+		# TMP_vanguard_drills
+		completion_reward = {
+			add_ideas = TMP_vanguard_drills_idea
+			add_timed_idea = {
+				idea = TMP_vanguard_drills_labor_idea
+				days = 60
+			}
+			country_event = { id = TMP_tier1_lore.13 }
+		}
+	}
+	focus = {
+		id = TMP_diplomatic_feelers
+		icon = GFX_focus_generic_eagle
+		relative_position_id = TMP_vanguard_drills
+		x = 0
+		y = 1
+		cost = 3 # 3 * 7 = 21 days (use 2 for 14d, 4 for 28d)
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		prerequisite = {
+			focus = TMP_vanguard_drills
+		}
+
+		mutually_exclusive = {
+		}
+
+		# TMP_diplomatic_feelers
+		completion_reward = {
+			add_war_support = -0.05
+			EQS = {
+				add_opinion_modifier = {
+					target = TMP
+					modifier = TMP_diplomatic_feelers_opinion
+				}
+			}
+			add_ideas = TMP_diplomatic_feelers_idea
+			country_event = { id = TMP_tier1_lore.15 }
+		}
+	}
+	focus = {
+		id = TMP_domestic_stewardship
+		icon = GFX_focus_generic_eagle
+		relative_position_id = TMP_field_quarters_setup
+		x = 1
+		y = 1
+		cost = 3 # 3 * 7 = 21 days (use 2 for 14d, 4 for 28d)
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		prerequisite = {
+			focus = TMP_field_quarters_setup
+		}
+
+		mutually_exclusive = {
+		}
+
+		# TMP_domestic_stewardship
+		completion_reward = {
+			add_stability = 0.05
+			add_ideas = TMP_domestic_stewardship_idea
+			country_event = { id = TMP_tier1_lore.14 }
+		}
+	}
+	focus = {
+		id = TMP_smuggler_tributaries
+		icon = GFX_focus_generic_eagle
+		relative_position_id = TMP_domestic_stewardship
+		x = 0
+		y = 1
+		cost = 3 # 3 * 7 = 21 days (use 2 for 14d, 4 for 28d)
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		prerequisite = {
+			focus = TMP_domestic_stewardship
+		}
+
+		mutually_exclusive = {
+		}
+
+		# TMP_smuggler_tributaries
+		completion_reward = {
+			add_stability = -0.05
+			add_offsite_building = {
+				type = industrial_complex
+				level = 1
+			}
+			add_ideas = TMP_smuggler_tributaries_idea
+			country_event = { id = TMP_tier1_lore.16 }
+		}
+	}
+	focus = {
+		id = TMP_island_charter
+		icon = GFX_focus_generic_eagle
+		relative_position_id = TMP_diplomatic_feelers
+		x = 1
+		y = 1
+		cost = 3 # 3 * 7 = 21 days (use 2 for 14d, 4 for 28d)
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		prerequisite = {
+			focus = TMP_diplomatic_feelers
+		}
+		prerequisite = {
+			focus = TMP_smuggler_tributaries
+		}
+
+		mutually_exclusive = {
+		}
+
+		# TMP_island_charter
+		# TMP_island_charter
+		completion_reward = {
+			add_political_power = 75
+			add_stability = 0.10
+			if = {
+				limit = { has_idea = TMP_post_rift_stabilization }
+				remove_ideas = TMP_post_rift_stabilization
+			}
+			if = {
+				limit = { has_idea = TMP_ration_synthesis_idea }
+				remove_ideas = TMP_ration_synthesis_idea
+			}
+			if = {
+				limit = { has_idea = TMP_vanguard_drills_idea }
+				remove_ideas = TMP_vanguard_drills_idea
+			}
+			if = {
+				limit = { has_idea = TMP_domestic_stewardship_idea }
+				remove_ideas = TMP_domestic_stewardship_idea
+			}
+			if = {
+				limit = { has_idea = TMP_diplomatic_feelers_idea }
+				remove_ideas = TMP_diplomatic_feelers_idea
+			}
+			if = {
+				limit = { has_idea = TMP_smuggler_tributaries_idea }
+				remove_ideas = TMP_smuggler_tributaries_idea
+			}
+			add_ideas = TMP_jura_equus_charter
+			country_event = { id = TMP_tier1_lore.17 }
+		}
+	}
+
+	#######################
+	###					###
+	###	 	TIER 2		###
+	###					###
+	#######################
+
+		focus = {
+		id = TMP_skill_audit_briefing
+		icon = GFX_focus_generic_eagle
+		relative_position_id = TMP_island_charter
+		x = -15
+		y = 1
+		cost = 3 # 3 * 7 = 21 days (use 2 for 14d, 4 for 28d)
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		prerequisite = {
+			focus = TMP_island_charter
+		}
+
+		mutually_exclusive = {
+		}
+
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = TMP_shop_floor_walkthrough
+		icon = GFX_focus_generic_eagle
+		relative_position_id = TMP_island_charter
+		x = -9
+		y = 1
+		cost = 3 # 3 * 7 = 21 days (use 2 for 14d, 4 for 28d)
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		prerequisite = {
+			focus = TMP_island_charter
+		}
+
+		mutually_exclusive = {
+		}
+
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = TMP_degenerate_workshops
+		icon = GFX_focus_generic_eagle
+		relative_position_id = TMP_shop_floor_walkthrough
+		x = -2
+		y = 1
+		cost = 3 # 3 * 7 = 21 days (use 2 for 14d, 4 for 28d)
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		prerequisite = {
+			focus = TMP_shop_floor_walkthrough
+		}
+
+		mutually_exclusive = {
+		}
+
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = TMP_jig_recalibration
+		icon = GFX_focus_generic_eagle
+		relative_position_id = TMP_degenerate_workshops
+		x = 0
+		y = 1
+		cost = 3 # 3 * 7 = 21 days (use 2 for 14d, 4 for 28d)
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		prerequisite = {
+			focus = TMP_degenerate_workshops
+		}
+
+		mutually_exclusive = {
+		}
+
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = TMP_modular_refit_bays
+		icon = GFX_focus_generic_eagle
+		relative_position_id = TMP_jig_recalibration
+		x = 1
+		y = 1
+		cost = 3 # 3 * 7 = 21 days (use 2 for 14d, 4 for 28d)
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		prerequisite = {
+			focus = TMP_jig_recalibration
+		}
+
+		mutually_exclusive = {
+		}
+
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = TMP_starved_requisition_lines
+		icon = GFX_focus_generic_eagle
+		relative_position_id = TMP_shop_floor_walkthrough
+		x = 2
+		y = 1
+		cost = 3 # 3 * 7 = 21 days (use 2 for 14d, 4 for 28d)
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		prerequisite = {
+			focus = TMP_shop_floor_walkthrough
+		}
+
+		mutually_exclusive = {
+		}
+
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = TMP_scrap_sorting_triage
+		icon = GFX_focus_generic_eagle
+		relative_position_id = TMP_starved_requisition_lines
+		x = 0
+		y = 1
+		cost = 3 # 3 * 7 = 21 days (use 2 for 14d, 4 for 28d)
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		prerequisite = {
+			focus = TMP_starved_requisition_lines
+		}
+
+		mutually_exclusive = {
+		}
+
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = TMP_synthetic_material_runs
+		icon = GFX_focus_generic_eagle
+		relative_position_id = TMP_scrap_sorting_triage
+		x = -1
+		y = 1
+		cost = 3 # 3 * 7 = 21 days (use 2 for 14d, 4 for 28d)
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		prerequisite = {
+			focus = TMP_scrap_sorting_triage
+		}
+
+		mutually_exclusive = {
+		}
+
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = TMP_mana_foundry_grid
+		icon = GFX_focus_generic_eagle
+		relative_position_id = TMP_shop_floor_walkthrough
+		x = 0
+		y = 1
+		cost = 3 # 3 * 7 = 21 days (use 2 for 14d, 4 for 28d)
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		prerequisite = {
+			focus = TMP_shop_floor_walkthrough
+		}
+
+		mutually_exclusive = {
+		}
+
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = TMP_load_shedding_protocol
+		icon = GFX_focus_generic_eagle
+		relative_position_id = TMP_mana_foundry_grid
+		x = 0
+		y = 1
+		cost = 3 # 3 * 7 = 21 days (use 2 for 14d, 4 for 28d)
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		prerequisite = {
+			focus = TMP_mana_foundry_grid
+		}
+
+		mutually_exclusive = {
+		}
+
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = TMP_unified_foundry_doctrine
+		icon = GFX_focus_generic_eagle
+		relative_position_id = TMP_load_shedding_protocol
+		x = 0
+		y = 2
+		cost = 3 # 3 * 7 = 21 days (use 2 for 14d, 4 for 28d)
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		prerequisite = {
+			focus = TMP_modular_refit_bays
+		}
+		prerequisite = {
+			focus = TMP_synthetic_material_runs
+		}
+		prerequisite = {
+			focus = TMP_load_shedding_protocol
+		}
+
+		mutually_exclusive = {
+		}
+
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = TMP_post_charter_session
+		icon = GFX_focus_generic_eagle
+		relative_position_id = TMP_island_charter
+		x = 9
+		y = 1
+		cost = 3 # 3 * 7 = 21 days (use 2 for 14d, 4 for 28d)
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		prerequisite = {
+			focus = TMP_island_charter
+		}
+
+		mutually_exclusive = {
+		}
+
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = TMP_name_the_strangers
+		icon = GFX_focus_generic_eagle
+		relative_position_id = TMP_post_charter_session
+		x = -1
+		y = 1
+		cost = 3 # 3 * 7 = 21 days (use 2 for 14d, 4 for 28d)
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		prerequisite = {
+			focus = TMP_post_charter_session
+		}
+
+		mutually_exclusive = {
+		}
+
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = TMP_species_protocol_notes
+		icon = GFX_focus_generic_eagle
+		relative_position_id = TMP_name_the_strangers
+		x = 0
+		y = 1
+		cost = 3 # 3 * 7 = 21 days (use 2 for 14d, 4 for 28d)
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		prerequisite = {
+			focus = TMP_name_the_strangers
+		}
+
+		mutually_exclusive = {
+		}
+
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = TMP_equus_federal_constitution
+		icon = GFX_focus_generic_eagle
+		relative_position_id = TMP_equilibrium_doctrine
+		x = 0
+		y = 1
+		cost = 3 # 3 * 7 = 21 days (use 2 for 14d, 4 for 28d)
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		prerequisite = {
+			focus = TMP_equilibrium_doctrine
+		}
+
+		mutually_exclusive = {
+		}
+
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = TMP_civic_integration_acts
+		icon = GFX_focus_generic_eagle
+		relative_position_id = TMP_post_charter_session
+		x = 1
+		y = 1
+		cost = 3 # 3 * 7 = 21 days (use 2 for 14d, 4 for 28d)
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		prerequisite = {
+			focus = TMP_post_charter_session
+		}
+
+		mutually_exclusive = {
+		}
+
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = TMP_guild_registry_patch
+		icon = GFX_focus_generic_eagle
+		relative_position_id = TMP_civic_integration_acts
+		x = 0
+		y = 1
+		cost = 3 # 3 * 7 = 21 days (use 2 for 14d, 4 for 28d)
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		prerequisite = {
+			focus = TMP_civic_integration_acts
+		}
+
+		mutually_exclusive = {
+		}
+
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = TMP_equilibrium_doctrine
+		icon = GFX_focus_generic_eagle
+		relative_position_id = TMP_guild_registry_patch
+		x = -1
+		y = 1
+		cost = 3 # 3 * 7 = 21 days (use 2 for 14d, 4 for 28d)
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		prerequisite = {
+			focus = TMP_guild_registry_patch
+		}
+		prerequisite = {
+			focus = TMP_species_protocol_notes
+		}
+
+		mutually_exclusive = {
+		}
+
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = TMP_table_of_organization
+		icon = GFX_focus_generic_eagle
+		relative_position_id = TMP_island_charter
+		x = 15
+		y = 1
+		cost = 3 # 3 * 7 = 21 days (use 2 for 14d, 4 for 28d)
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		prerequisite = {
+			focus = TMP_island_charter
+		}
+
+		mutually_exclusive = {
+		}
+
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = TMP_executive_expansion
+		icon = GFX_focus_generic_eagle
+		relative_position_id = TMP_table_of_organization
+		x = -1
+		y = 1
+		cost = 3 # 3 * 7 = 21 days (use 2 for 14d, 4 for 28d)
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		prerequisite = {
+			focus = TMP_table_of_organization
+		}
+
+		mutually_exclusive = {
+		}
+
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = TMP_liaison_assignments
+		icon = GFX_focus_generic_eagle
+		relative_position_id = TMP_executive_expansion
+		x = 0
+		y = 1
+		cost = 3 # 3 * 7 = 21 days (use 2 for 14d, 4 for 28d)
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		prerequisite = {
+			focus = TMP_executive_expansion
+		}
+
+		mutually_exclusive = {
+		}
+
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = TMP_officer_exchange_trials
+		icon = GFX_focus_generic_eagle
+		relative_position_id = TMP_liaison_assignments
+		x = 0
+		y = 1
+		cost = 3 # 3 * 7 = 21 days (use 2 for 14d, 4 for 28d)
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		prerequisite = {
+			focus = TMP_liaison_assignments
+		}
+
+		mutually_exclusive = {
+		}
+
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = TMP_staff_war_gaming
+		icon = GFX_focus_generic_eagle
+		relative_position_id = TMP_table_of_organization
+		x = 1
+		y = 1
+		cost = 3 # 3 * 7 = 21 days (use 2 for 14d, 4 for 28d)
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		prerequisite = {
+			focus = TMP_table_of_organization
+		}
+
+		mutually_exclusive = {
+		}
+
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = TMP_evac_lane_drills
+		icon = GFX_focus_generic_eagle
+		relative_position_id = TMP_staff_war_gaming
+		x = 0
+		y = 1
+		cost = 3 # 3 * 7 = 21 days (use 2 for 14d, 4 for 28d)
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		prerequisite = {
+			focus = TMP_staff_war_gaming
+		}
+
+		mutually_exclusive = {
+		}
+
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = TMP_civil_defense_levies
+		icon = GFX_focus_generic_eagle
+		relative_position_id = TMP_evac_lane_drills
+		x = 0
+		y = 1
+		cost = 3 # 3 * 7 = 21 days (use 2 for 14d, 4 for 28d)
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		prerequisite = {
+			focus = TMP_evac_lane_drills
+		}
+
+		mutually_exclusive = {
+		}
+
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = TMP_reorganize_the_numbers
+		icon = GFX_focus_generic_eagle
+		relative_position_id = TMP_table_of_organization
+		x = 0
+		y = 4
+		cost = 3 # 3 * 7 = 21 days (use 2 for 14d, 4 for 28d)
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		prerequisite = {
+			focus = TMP_officer_exchange_trials
+		}
+		prerequisite = {
+			focus = TMP_civil_defense_levies
+		}
+
+		mutually_exclusive = {
+		}
+
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = TMP_decode_equus_magic
+		icon = GFX_focus_generic_eagle
+		relative_position_id = TMP_skill_audit_briefing
+		x = -1
+		y = 1
+		cost = 3 # 3 * 7 = 21 days (use 2 for 14d, 4 for 28d)
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		prerequisite = {
+			focus = TMP_skill_audit_briefing
+		}
+
+		mutually_exclusive = {
+		}
+
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = TMP_leyline_diff_check
+		icon = GFX_focus_generic_eagle
+		relative_position_id = TMP_decode_equus_magic
+		x = 0
+		y = 1
+		cost = 3 # 3 * 7 = 21 days (use 2 for 14d, 4 for 28d)
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		prerequisite = {
+			focus = TMP_decode_equus_magic
+		}
+
+		mutually_exclusive = {
+		}
+
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = TMP_degenerate_framing
+		icon = GFX_focus_generic_eagle
+		relative_position_id = TMP_leyline_diff_check
+		x = 0
+		y = 1
+		cost = 3 # 3 * 7 = 21 days (use 2 for 14d, 4 for 28d)
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		prerequisite = {
+			focus = TMP_leyline_diff_check
+		}
+
+		mutually_exclusive = {
+		}
+
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = TMP_starved_containment
+		icon = GFX_focus_generic_eagle
+		relative_position_id = TMP_skill_audit_briefing
+		x = 1
+		y = 1
+		cost = 3 # 3 * 7 = 21 days (use 2 for 14d, 4 for 28d)
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		prerequisite = {
+			focus = TMP_skill_audit_briefing
+		}
+
+		mutually_exclusive = {
+		}
+
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = TMP_corrosion_patch
+		icon = GFX_focus_generic_eagle
+		relative_position_id = TMP_starved_containment
+		x = 0
+		y = 1
+		cost = 3 # 3 * 7 = 21 days (use 2 for 14d, 4 for 28d)
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		prerequisite = {
+			focus = TMP_starved_containment
+		}
+
+		mutually_exclusive = {
+		}
+
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = TMP_skill_isolation
+		icon = GFX_focus_generic_eagle
+		relative_position_id = TMP_corrosion_patch
+		x = 0
+		y = 1
+		cost = 3 # 3 * 7 = 21 days (use 2 for 14d, 4 for 28d)
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		prerequisite = {
+			focus = TMP_corrosion_patch
+		}
+
+		mutually_exclusive = {
+		}
+
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = TMP_gluttony_threshold
+		icon = GFX_focus_generic_eagle
+		relative_position_id = TMP_degenerate_framing
+		x = 1
+		y = 1
+		cost = 3 # 3 * 7 = 21 days (use 2 for 14d, 4 for 28d)
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		prerequisite = {
+			focus = TMP_degenerate_framing
+		}
+		prerequisite = {
+			focus = TMP_skill_isolation
+		}
+
+		mutually_exclusive = {
+		}
+
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = TMP_chart_the_north
+		icon = GFX_focus_generic_eagle
+		relative_position_id = TMP_island_charter
+		x = -4
+		y = 2
+		cost = 3 # 3 * 7 = 21 days (use 2 for 14d, 4 for 28d)
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		prerequisite = {
+			focus = TMP_island_charter
+		}
+
+		mutually_exclusive = {
+		}
+
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = TMP_shoal_buoy_updates
+		icon = GFX_focus_generic_eagle
+		relative_position_id = TMP_chart_the_north
+		x = 0
+		y = 1
+		cost = 3 # 3 * 7 = 21 days (use 2 for 14d, 4 for 28d)
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		prerequisite = {
+			focus = TMP_chart_the_north
+		}
+
+		mutually_exclusive = {
+		}
+
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = TMP_forward_anchorages
+		icon = GFX_focus_generic_eagle
+		relative_position_id = TMP_shoal_buoy_updates
+		x = 0
+		y = 1
+		cost = 3 # 3 * 7 = 21 days (use 2 for 14d, 4 for 28d)
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		prerequisite = {
+			focus = TMP_shoal_buoy_updates
+		}
+
+		mutually_exclusive = {
+		}
+
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = TMP_quarantine_diplomacy
+		icon = GFX_focus_generic_eagle
+		relative_position_id = TMP_island_charter
+		x = -2
+		y = 2
+		cost = 3 # 3 * 7 = 21 days (use 2 for 14d, 4 for 28d)
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		prerequisite = {
+			focus = TMP_island_charter
+		}
+
+		mutually_exclusive = {
+			focus = TMP_shadow_syndicates
+		}
+
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = TMP_harbormaster_cables
+		icon = GFX_focus_generic_eagle
+		relative_position_id = TMP_quarantine_diplomacy
+		x = 0
+		y = 1
+		cost = 3 # 3 * 7 = 21 days (use 2 for 14d, 4 for 28d)
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		prerequisite = {
+			focus = TMP_quarantine_diplomacy
+		}
+
+		mutually_exclusive = {
+		}
+
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = TMP_port_health_accords
+		icon = GFX_focus_generic_eagle
+		relative_position_id = TMP_harbormaster_cables
+		x = 0
+		y = 1
+		cost = 3 # 3 * 7 = 21 days (use 2 for 14d, 4 for 28d)
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		prerequisite = {
+			focus = TMP_harbormaster_cables
+		}
+
+		mutually_exclusive = {
+		}
+
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = TMP_southern_maritime_accord
+		icon = GFX_focus_generic_eagle
+		relative_position_id = TMP_port_health_accords
+		x = -1
+		y = 1
+		cost = 3 # 3 * 7 = 21 days (use 2 for 14d, 4 for 28d)
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		prerequisite = {
+			focus = TMP_port_health_accords
+		}
+		prerequisite = {
+			focus = TMP_forward_anchorages
+		}
+
+		mutually_exclusive = {
+		}
+
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = TMP_shadow_syndicates
+		icon = GFX_focus_generic_eagle
+		relative_position_id = TMP_island_charter
+		x = 2
+		y = 2
+		cost = 3 # 3 * 7 = 21 days (use 2 for 14d, 4 for 28d)
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		prerequisite = {
+			focus = TMP_island_charter
+		}
+
+		mutually_exclusive = {
+		}
+
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = TMP_dead_drop_networks
+		icon = GFX_focus_generic_eagle
+		relative_position_id = TMP_shadow_syndicates
+		x = 0
+		y = 1
+		cost = 3 # 3 * 7 = 21 days (use 2 for 14d, 4 for 28d)
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		prerequisite = {
+			focus = TMP_shadow_syndicates
+		}
+
+		mutually_exclusive = {
+		}
+
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = TMP_cover_manifest_scrub
+		icon = GFX_focus_generic_eagle
+		relative_position_id = TMP_dead_drop_networks
+		x = 0
+		y = 1
+		cost = 3 # 3 * 7 = 21 days (use 2 for 14d, 4 for 28d)
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		prerequisite = {
+			focus = TMP_dead_drop_networks
+		}
+
+		mutually_exclusive = {
+		}
+
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = TMP_amphibious_contingents
+		icon = GFX_focus_generic_eagle
+		relative_position_id = TMP_island_charter
+		x = 4
+		y = 2
+		cost = 3 # 3 * 7 = 21 days (use 2 for 14d, 4 for 28d)
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		prerequisite = {
+			focus = TMP_island_charter
+		}
+
+		mutually_exclusive = {
+		}
+
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = TMP_raft_drop_drills
+		icon = GFX_focus_generic_eagle
+		relative_position_id = TMP_amphibious_contingents
+		x = 0
+		y = 1
+		cost = 3 # 3 * 7 = 21 days (use 2 for 14d, 4 for 28d)
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		prerequisite = {
+			focus = TMP_amphibious_contingents
+		}
+
+		mutually_exclusive = {
+		}
+
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = TMP_raider_interdiction
+		icon = GFX_focus_generic_eagle
+		relative_position_id = TMP_raft_drop_drills
+		x = 0
+		y = 1
+		cost = 3 # 3 * 7 = 21 days (use 2 for 14d, 4 for 28d)
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		prerequisite = {
+			focus = TMP_raft_drop_drills
+		}
+
+		mutually_exclusive = {
+		}
+
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = TMP_littoral_shadow_doctrine
+		icon = GFX_focus_generic_eagle
+		relative_position_id = TMP_raider_interdiction
+		x = -1
+		y = 1
+		cost = 3 # 3 * 7 = 21 days (use 2 for 14d, 4 for 28d)
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		prerequisite = {
+			focus = TMP_raider_interdiction
+		}
+		prerequisite = {
+			focus = TMP_cover_manifest_scrub
+		}
+
+		mutually_exclusive = {
+		}
+
+		completion_reward = {
+		}
+	}
+	focus = {
+		id = TMP_continental_readiness
+		icon = GFX_focus_generic_eagle
+		relative_position_id = TMP_island_charter
+		x = 0
+		y = 6
+		cost = 3 # 3 * 7 = 21 days (use 2 for 14d, 4 for 28d)
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		prerequisite = {
+			focus = TMP_gluttony_threshold
+		}
+		prerequisite = {
+			focus = TMP_unified_foundry_doctrine
+		}
+		prerequisite = {
+			focus = TMP_southern_maritime_accord
+			focus = TMP_littoral_shadow_doctrine
+		}
+		prerequisite = {
+			focus = TMP_equus_federal_constitution
+		}
+		prerequisite = {
+			focus = TMP_reorganize_the_numbers
+		}
+
+		mutually_exclusive = {
+		}
+
+		completion_reward = {
+		}
 	}
 }

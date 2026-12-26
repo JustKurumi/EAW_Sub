@@ -1,0 +1,222 @@
+add_namespace = TMP_tier1_lore
+
+# 1. TMP_stabilise_the_city
+country_event = {
+	id = TMP_tier1_lore.1
+	title = TMP_tier1_lore.1.t
+	desc = TMP_tier1_lore.1.d
+	picture = GFX_report_event_generic_rally_3
+	is_triggered_only = yes
+
+	option = {
+		name = TMP_tier1_lore.1.a
+	}
+}
+
+# 2. TMP_assess_the_rift
+country_event = {
+	id = TMP_tier1_lore.2
+	title = TMP_tier1_lore.2.t
+	desc = TMP_tier1_lore.2.d
+	picture = GFX_report_event_generic_rally_3
+	is_triggered_only = yes
+
+	option = {
+		name = TMP_tier1_lore.2.a
+	}
+}
+
+# 3. TMP_great_sage_baseline
+country_event = {
+	id = TMP_tier1_lore.3
+	title = TMP_tier1_lore.3.t
+	desc = TMP_tier1_lore.3.d
+	picture = GFX_report_event_generic_rally_3
+	is_triggered_only = yes
+
+	option = {
+		name = TMP_tier1_lore.3.a
+	}
+}
+
+# 4. TMP_coastwatch_lookouts
+country_event = {
+	id = TMP_tier1_lore.4
+	title = TMP_tier1_lore.4.t
+	desc = TMP_tier1_lore.4.d
+	picture = GFX_report_event_generic_rally_3
+	is_triggered_only = yes
+
+	option = {
+		name = TMP_tier1_lore.4.a
+	}
+}
+
+# 5. TMP_magicule_sampling
+country_event = {
+	id = TMP_tier1_lore.5
+	title = TMP_tier1_lore.5.t
+	desc = TMP_tier1_lore.5.d
+	picture = GFX_report_event_generic_rally_3
+	is_triggered_only = yes
+
+	option = {
+		name = TMP_tier1_lore.5.a
+	}
+}
+
+# 6. TMP_signal_jamming_trials
+country_event = {
+	id = TMP_tier1_lore.6
+	title = TMP_tier1_lore.6.t
+	desc = TMP_tier1_lore.6.d
+	picture = GFX_report_event_generic_rally_3
+	is_triggered_only = yes
+
+	option = {
+		name = TMP_tier1_lore.6.a
+	}
+}
+
+# 7. TMP_pier_crane_repairs
+country_event = {
+	id = TMP_tier1_lore.7
+	title = TMP_tier1_lore.7.t
+	desc = TMP_tier1_lore.7.d
+	picture = GFX_report_event_generic_rally_3
+	is_triggered_only = yes
+
+	option = {
+		name = TMP_tier1_lore.7.a
+	}
+}
+
+# 8. TMP_beachhead_survey
+country_event = {
+	id = TMP_tier1_lore.8
+	title = TMP_tier1_lore.8.t
+	desc = TMP_tier1_lore.8.d
+	picture = GFX_report_event_generic_rally_3
+	is_triggered_only = yes
+
+	option = {
+		name = TMP_tier1_lore.8.a
+	}
+}
+
+# 9. TMP_coastal_batteries
+country_event = {
+	id = TMP_tier1_lore.9
+	title = TMP_tier1_lore.9.t
+	desc = TMP_tier1_lore.9.d
+	picture = GFX_report_event_generic_rally_3
+	is_triggered_only = yes
+
+	option = {
+		name = TMP_tier1_lore.9.a
+	}
+}
+
+# 10. TMP_predator_salvage_runs
+country_event = {
+	id = TMP_tier1_lore.10
+	title = TMP_tier1_lore.10.t
+	desc = TMP_tier1_lore.10.d
+	picture = GFX_report_event_generic_rally_3
+	is_triggered_only = yes
+
+	option = {
+		name = TMP_tier1_lore.10.a
+	}
+}
+
+# 11. TMP_ration_synthesis
+country_event = {
+	id = TMP_tier1_lore.11
+	title = TMP_tier1_lore.11.t
+	desc = TMP_tier1_lore.11.d
+	picture = GFX_report_event_generic_rally_3
+	is_triggered_only = yes
+
+	option = {
+		name = TMP_tier1_lore.11.a
+	}
+}
+
+# 12. TMP_field_quarters_setup
+country_event = {
+	id = TMP_tier1_lore.12
+	title = TMP_tier1_lore.12.t
+	desc = TMP_tier1_lore.12.d
+	picture = GFX_report_event_generic_rally_3
+	is_triggered_only = yes
+
+	option = {
+		name = TMP_tier1_lore.12.a
+	}
+}
+
+# 13. TMP_vanguard_drills
+country_event = {
+	id = TMP_tier1_lore.13
+	title = TMP_tier1_lore.13.t
+	desc = TMP_tier1_lore.13.d
+	picture = GFX_report_event_generic_rally_3
+	is_triggered_only = yes
+
+	option = {
+		name = TMP_tier1_lore.13.a
+	}
+}
+
+# 14. TMP_domestic_stewardship
+country_event = {
+	id = TMP_tier1_lore.14
+	title = TMP_tier1_lore.14.t
+	desc = TMP_tier1_lore.14.d
+	picture = GFX_report_event_generic_rally_3
+	is_triggered_only = yes
+
+	option = {
+		name = TMP_tier1_lore.14.a
+	}
+}
+
+# 15. TMP_diplomatic_feelers
+country_event = {
+	id = TMP_tier1_lore.15
+	title = TMP_tier1_lore.15.t
+	desc = TMP_tier1_lore.15.d
+	picture = GFX_report_event_generic_rally_3
+	is_triggered_only = yes
+
+	option = {
+		name = TMP_tier1_lore.15.a
+	}
+}
+
+# 16. TMP_smuggler_tributaries
+country_event = {
+	id = TMP_tier1_lore.16
+	title = TMP_tier1_lore.16.t
+	desc = TMP_tier1_lore.16.d
+	picture = GFX_report_event_generic_rally_3
+	is_triggered_only = yes
+
+	option = {
+		name = TMP_tier1_lore.16.a
+	}
+}
+
+# 17. TMP_island_charter
+country_event = {
+	id = TMP_tier1_lore.17
+	title = TMP_tier1_lore.17.t
+	desc = TMP_tier1_lore.17.d
+	picture = GFX_report_event_generic_rally_3
+	is_triggered_only = yes
+
+	option = {
+		name = TMP_tier1_lore.17.a
+	}
+}
